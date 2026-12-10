@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the Creative Web Infotech gallery - a showcase of web design, development, and digital project work.">
+  <meta name="keywords" content="web design gallery, portfolio, website projects, Creative Web Infotech">
+  <meta name="author" content="Aman Maurya">
+  <title>Gallery | Creative Web Infotech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Creative<span>Web</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" data-page="index.html" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="about.html" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="services.html" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="gallery.html" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link btn-nav" data-page="contact.html" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== PAGE BANNER ==================== -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Gallery</h1>
+      <p>A look at our work, workspace, and creative process.</p>
+      <div class="breadcrumb-custom">
+        <a href="index.html">Home</a> / <span>Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY ==================== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">Our Work</span>
+        <h2>Projects &amp; Moments</h2>
+        <p>Browse through a collection of our web work and team moments. Click any image to view it larger.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="office">Office</button>
+        <button class="filter-btn" data-filter="team">Team</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="row" id="galleryGrid">
+        <!-- Item 1 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="web">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80" data-caption="Business website dashboard design">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=75" alt="Business website dashboard design on laptop" loading="lazy">
+            <div class="gallery-overlay"><span>Business Dashboard</span></div>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="office">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80" data-caption="Modern office workspace">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=75" alt="Modern office workspace with natural light" loading="lazy">
+            <div class="gallery-overlay"><span>Our Workspace</span></div>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="team">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80" data-caption="Team collaboration session">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=75" alt="Team collaborating on a project together" loading="lazy">
+            <div class="gallery-overlay"><span>Team Collaboration</span></div>
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="web">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1400&q=80" data-caption="Clean website layout design">
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=700&q=75" alt="Clean website layout design on screen" loading="lazy">
+            <div class="gallery-overlay"><span>Website Layout</span></div>
+          </div>
+        </div>
+        <!-- Item 5 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="team">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=80" data-caption="Planning and brainstorming session">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=75" alt="Team planning and brainstorming ideas" loading="lazy">
+            <div class="gallery-overlay"><span>Planning Session</span></div>
+          </div>
+        </div>
+        <!-- Item 6 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="web">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=1400&q=80" data-caption="Responsive design across devices">
+            <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=700&q=75" alt="Responsive website displayed on multiple devices" loading="lazy">
+            <div class="gallery-overlay"><span>Responsive Design</span></div>
+          </div>
+        </div>
+        <!-- Item 7 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="office">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1400&q=80" data-caption="Office work environment">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=75" alt="Bright office work environment with desk setup" loading="lazy">
+            <div class="gallery-overlay"><span>Office Space</span></div>
+          </div>
+        </div>
+        <!-- Item 8 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="web">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1400&q=80" data-caption="Website design mockup">
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=700&q=75" alt="Website design mockup on desktop screen" loading="lazy">
+            <div class="gallery-overlay"><span>Design Mockup</span></div>
+          </div>
+        </div>
+        <!-- Item 9 -->
+        <div class="col-sm-6 col-lg-4 gallery-item" data-category="team">
+          <div class="gallery-card" data-full="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1400&q=80" data-caption="Team working on a project strategy">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=700&q=75" alt="Team working together on project strategy" loading="lazy">
+            <div class="gallery-overlay"><span>Project Strategy</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LIGHTBOX ==================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+      <img src="" alt="Gallery preview" id="lightboxImg">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ==================== CTA ==================== -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Like What You See?</h2>
+      <p>We&apos;d love to build something similar for your business. Let&apos;s talk.</p>
+      <a href="contact.html" class="btn-white">Start a Project</a>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h4>Creative<span style="color:#4d8dff;">Web</span></h4>
+          <p>We design and develop responsive, user-friendly websites that help businesses grow online. Based in Adajan, Surat.</p>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Web Design</a></li>
+            <li><a href="services.html">Responsive Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">SEO &amp; Performance</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h4>Contact Info</h4>
+          <ul class="footer-links footer-contact">
+            <li>201, 2nd Floor, Mega Royal,<br>Honey Park Cross Rd, Adajan,<br>Surat &ndash; 395009</li>
+            <li>Phone: +91 98765 43210</li>
+            <li>Email: info@creativewebinfotech.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Creative Web Infotech. All rights reserved. | Developed by Aman Maurya | <a href="admin/login.php" style="color:#8a909a;text-decoration:underline;">Admin</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8679;</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
